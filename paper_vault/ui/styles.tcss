@@ -1,0 +1,148 @@
+/* PaperVault — dark, terminal-native styling. */
+
+Screen {
+    background: $surface;
+}
+
+.brand {
+    color: $accent;
+    text-style: bold;
+    padding: 0 0 1 0;
+}
+
+.subtle {
+    color: $text-muted;
+}
+
+.status {
+    color: $text-muted;
+    padding: 1 0 0 0;
+}
+
+.status.error {
+    color: $error;
+    text-style: bold;
+}
+
+/* --- Unlock screen --- */
+#unlock-box {
+    width: 64;
+    height: auto;
+    border: round $primary;
+    padding: 2 3;
+    margin: 2 0;
+}
+
+#unlock-title {
+    text-style: bold;
+}
+
+#unlock-buttons {
+    height: auto;
+    padding: 1 0 0 0;
+}
+
+#unlock-buttons Button {
+    margin: 0 1 0 0;
+}
+
+/* --- Dashboard --- */
+#dashboard {
+    padding: 1 2;
+    height: 1fr;
+}
+
+#dashboard #search {
+    margin: 0 0 1 0;
+}
+
+#entries {
+    height: 1fr;
+    border: round $primary;
+}
+
+/* --- Detail --- */
+#detail-box {
+    width: 80;
+    height: auto;
+    max-height: 90%;
+    border: round $primary;
+    padding: 2 3;
+    margin: 1 0;
+}
+
+#detail-box Static {
+    padding: 0 0 1 0;
+}
+
+#detail-password {
+    color: $warning;
+}
+
+/* --- Forms --- */
+#form-box {
+    width: 80;
+    height: auto;
+    max-height: 95%;
+    border: round $primary;
+    padding: 2 3;
+    margin: 1 0;
+}
+
+#form-box TextArea {
+    height: 6;
+    margin: 0 0 1 0;
+}
+
+#form-buttons, #paper-buttons, #import-buttons {
+    height: auto;
+    padding: 1 0 0 0;
+}
+
+#form-buttons Button,
+#paper-buttons Button,
+#import-buttons Button {
+    margin: 0 1 0 0;
+}
+
+/* --- Paper export/import --- */
+#paper-box, #import-box {
+    width: 84;
+    height: auto;
+    max-height: 95%;
+    border: round $primary;
+    padding: 2 3;
+    margin: 1 0;
+}
+
+#paper-code {
+    height: 10;
+}
+
+#import-code {
+    height: 8;
+}
+
+#import-preview {
+    padding: 1 0 0 0;
+    color: $text;
+}
+
+/* --- Modals --- */
+#modal {
+    width: 60;
+    height: auto;
+    border: thick $error;
+    background: $panel;
+    padding: 2 3;
+    align: center middle;
+}
+
+.modal-buttons {
+    height: auto;
+    padding: 1 0 0 0;
+}
+
+.modal-buttons Button {
+    margin: 0 1 0 0;
+}

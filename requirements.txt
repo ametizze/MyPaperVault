@@ -1,0 +1,7 @@
+textual>=0.50
+cryptography>=42.0
+argon2-cffi>=23.1
+pyperclip>=1.8
+pytest>=8.0
+ruff>=0.4
+pyinstaller>=6.0

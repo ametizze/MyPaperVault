@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paper-vault"
+version = "1.0.0"
+description = "Local-first, encrypted terminal password manager with paper backup codes."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "PaperVault" }]
+keywords = ["password-manager", "tui", "textual", "encryption", "argon2"]
+dependencies = [
+    "textual>=0.50",
+    "cryptography>=42.0",
+    "argon2-cffi>=23.1",
+]
+
+[project.optional-dependencies]
+clipboard = ["pyperclip>=1.8"]
+dev = ["pytest>=8.0", "ruff>=0.4", "pyinstaller>=6.0"]
+
+[project.scripts]
+paper-vault = "paper_vault.main:main"
+
+[tool.setuptools]
+packages = ["paper_vault", "paper_vault.ui"]
+
+[tool.setuptools.package-data]
+"paper_vault.ui" = ["*.tcss"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 90
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+# Keep `datetime.timezone.utc` so the code also runs on Python 3.10 toolchains.
+ignore = ["UP017"]
